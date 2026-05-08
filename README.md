@@ -3,7 +3,7 @@
 Welcome to the official repository for AntiAngioPred, a machine learning-based platform developed for predicting anti-angiogenic peptides involved in inhibiting blood vessel formation associated with tumor growth and cancer progression.
 
 Web Server:  
-http://clri.res.in/subramanian/tools/antiangiopred/
+https://webs.iiitd.edu.in/raghava/antiangiopred/
 
 Mirror Server:  
 http://crdd.osdd.net/raghava/antiangiopred/
