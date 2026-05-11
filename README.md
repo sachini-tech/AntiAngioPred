@@ -5,8 +5,7 @@ Welcome to the official repository for AntiAngioPred, a machine learning-based p
 Web Server:  
 https://webs.iiitd.edu.in/raghava/antiangiopred/
 
-Mirror Server:  
-http://crdd.osdd.net/raghava/antiangiopred/
+ZENODO : https://doi.org/10.5281/zenodo.20080041
 
 ---
 
